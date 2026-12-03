@@ -20,8 +20,8 @@
 
 ## 5. Módulo de estilos y verificación integral (rama `feat/modulo-estilos`)
 
-- [ ] 5.1 Crear la rama `feat/modulo-estilos`, crear `styles.css` y enlazarlo en `index.html` diferenciando visualmente el ticket actual, la lista de historial, el estado vacío, los botones de acción y las prioridades (`BAJA`, `MEDIA`, `ALTA`, `CRÍTICA`), verificando visualmente en el navegador que cada prioridad aplica su distintivo y el diseño es legible en escritorio y móvil.
-- [ ] 5.2 Realizar prueba de integración completa tras integrar las ramas de módulos: generar tickets en `Todas`, `Hardware`, `Red` y `Software`, comprobar el tope de 5 en historial, copiar al portapapeles, limpiar historial y generar un ticket nuevo sin errores en consola.
+- [x] 5.1 Crear la rama `feat/modulo-estilos`, crear `styles.css` y enlazarlo en `index.html` diferenciando visualmente el ticket actual, la lista de historial, el estado vacío, los botones de acción y las prioridades (`BAJA`, `MEDIA`, `ALTA`, `CRÍTICA`), verificando visualmente en el navegador que cada prioridad aplica su distintivo y el diseño es legible en escritorio y móvil.
+- [x] 5.2 Realizar prueba de integración completa tras integrar las ramas de módulos: generar tickets en `Todas`, `Hardware`, `Red` y `Software`, comprobar el tope de 5 en historial, copiar al portapapeles, limpiar historial y generar un ticket nuevo sin errores en consola.
 
 ## Workflow follow-up
 
