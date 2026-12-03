@@ -3,15 +3,52 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Generador de Incidencias - Soporte Técnico</title>
+  <title>Generador de Incidencias - Soporte Técnico CAU</title>
 </head>
 <body>
-  <h1>CAU / Soporte Técnico — Generador de Incidencias</h1>
-  <button id="btn-generar" type="button">Nueva incidencia</button>
-  <p id="ticket-salida"></p>
+  <main class="cau-container">
+    <header class="cau-header">
+      <h1>CAU / Soporte Técnico — Generador de Incidencias</h1>
+      <p class="cau-subtitle">Simulador de tickets de soporte mediante gramáticas libres de contexto</p>
+    </header>
 
-  <!-- Carga primero la librería Aventura.js y después la gramática -->
+    <section class="cau-controles" aria-label="Controles de generación">
+      <div class="control-grupo">
+        <label for="categoria-select">Categoría:</label>
+        <select id="categoria-select" name="categoria">
+          <option value="Todas" selected>Todas</option>
+          <option value="Hardware">Hardware</option>
+          <option value="Red">Red</option>
+          <option value="Software">Software</option>
+        </select>
+      </div>
+      <button id="btn-generar" type="button" class="btn btn-primario">Nueva incidencia</button>
+    </section>
+
+    <section id="ticket-actual" class="ticket-actual" aria-live="polite" aria-label="Ticket actual">
+      <div class="ticket-cabecera">
+        <span class="ticket-etiqueta">Ticket actual</span>
+        <span id="ticket-prioridad" class="badge-prioridad" data-prioridad="MEDIA">MEDIA</span>
+      </div>
+      <p id="ticket-salida" class="ticket-texto"></p>
+      <div class="ticket-acciones">
+        <button id="btn-copiar" type="button" class="btn btn-secundario">Copiar ticket</button>
+        <span id="copiar-estado" class="copiar-estado" role="status" aria-live="polite"></span>
+      </div>
+    </section>
+
+    <section class="historial-panel" aria-label="Historial de tickets">
+      <div class="historial-cabecera">
+        <h2>Últimos 5 tickets</h2>
+        <button id="btn-limpiar" type="button" class="btn btn-peligro">Limpiar historial</button>
+      </div>
+      <p id="historial-vacio" class="historial-vacio">No hay tickets en el historial.</p>
+      <ul id="historial-lista" class="historial-lista"></ul>
+    </section>
+  </main>
+
   <script src="aventura.js"></script>
-  <script src="incidencias.js"></script>
+  <script defer src="incidencias.js"></script>
+  <script defer src="historial.js"></script>
 </body>
 </html>
